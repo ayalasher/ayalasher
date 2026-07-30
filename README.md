@@ -2,7 +2,7 @@
 
 ###  Data Engineer | mobile apps | n8n automation
 
-I’m an aspiring **Data Engineer** with hands-on experience building **batch and real-time data pipelines** using Python, SQL, Apache Airflow, Kafka, and Flink frm my learning and projects. I enjoy working on data ingestion, transformation, orchestration, and turning raw data into reliable, analytics-ready systems.
+I’m a **Data And analytics Engineer** with hands-on experience building **batch and real-time data pipelines** using Python, SQL, Apache Airflow, mage and clickhouse in my daily work and projects. I enjoy working on data ingestion, transformation, orchestration, and turning raw data into reliable, analytics-ready systems.
 
 ---
 
@@ -21,13 +21,14 @@ I’m an aspiring **Data Engineer** with hands-on experience building **batch an
 Python, SQL  
 
 **Data Engineering & Streaming:**  
-Apache Kafka, Apache Flink, PySpark,pandas , numpy  
+Apache Kafka, Apache Flink, PySpark,pandas , numpy , Databricks
 
 **Databases & Storage:**  
-PostgreSQL, MySQL, Snowflake, TimescaleDB, Azure Data Lake Storage  
+PostgreSQL, MySQL, Snowflake, TimescaleDB, Azure Data Lake Storage, Clickhouse
 
 **Workflow Orchestration:**  
 Apache Airflow  
+Mage AI
 
 **Cloud & DevOps:**  
 AWS, Azure, Docker, Linux  
@@ -35,6 +36,8 @@ AWS, Azure, Docker, Linux
 **Visualization & Monitoring:**  
 Grafana
 prometheus
+Databricks dashboards
+apache superset
 
 **Version Control:**  
 Git, GitHub  
