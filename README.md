@@ -1,6 +1,6 @@
 # Hi 👋, I’m Maxwel Ayal Asher
 
-###  Data Engineer | mobile apps | n8n automation
+###  Data Engineer | Automation systems | Platform Engineering
 
 I’m a **Data And analytics Engineer** with hands-on experience building **batch and real-time data pipelines** using Python, SQL, Apache Airflow, mage and clickhouse in my daily work and projects. I enjoy working on data ingestion, transformation, orchestration, and turning raw data into reliable, analytics-ready systems.
 
